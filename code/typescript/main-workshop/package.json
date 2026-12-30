@@ -19,7 +19,7 @@
     "typescript": "^4.3.5"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.25.0",
+    "aws-cdk-lib": "^2.280.0",
     "constructs": "^10.0.5",
     "cdk-dynamo-table-viewer": "^0.2.0"
   }
